@@ -1,0 +1,647 @@
+[
+  {
+    "name": "EM1",
+    "slug": "em1",
+    "url": "https://em1.com/",
+    "one_line": "Closed-circuit AI assistant for emergency managers that answers from your agency's plans and vetted EM doctrine.",
+    "category": "Planning & Plans",
+    "em_use_cases": [
+      "Review EOPs and hazard mitigation plans against crosswalks like CPG 101, HMP, and Tier II",
+      "Draft and streamline after-action reports",
+      "Query agency plans, policies, and resources from the field"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "EM1 says all data is protected from model training and it will never use your data without consent; it markets itself as closed circuit.",
+    "em_specific": true,
+    "source_url": "https://em1.com/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "IEM Resilian.IQ",
+    "slug": "iem-resilian-iq",
+    "url": "https://iem.com/iem-software-solutions-resilian/",
+    "one_line": "AI-powered emergency operations planning platform for planners managing complex, multi-jurisdiction plans.",
+    "category": "Planning & Plans",
+    "em_use_cases": [
+      "Generate and update EOP sections using templates grounded in planning doctrine",
+      "Track plan projects and tasks across departments and jurisdictions",
+      "Keep GIS files, maps, and plan documents in one workspace"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "IEM says jurisdiction data is never used to train AI models and cites FedRAMP-authorized platforms and NIST AI RMF alignment.",
+    "em_specific": true,
+    "source_url": "https://iem.com/iem-software-solutions-resilian/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Perimeter Plan",
+    "slug": "perimeter-plan",
+    "url": "https://perimeterplatform.com/perimeter-plan",
+    "one_line": "AI evacuation planning and traffic simulation for pre-event planning, tabletops, and developing incidents.",
+    "category": "Planning & Plans",
+    "em_use_cases": [
+      "Check evacuation clearance times and find choke points",
+      "Compare phased or staged evacuation strategies by zone",
+      "Rehearse evacuation plans in tabletop exercises"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "No data-training or government compliance statement found on the product page; ask the vendor before uploading local plans.",
+    "em_specific": true,
+    "source_url": "https://perimeterplatform.com/perimeter-plan",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "In Case of Crisis Assist",
+    "slug": "in-case-of-crisis-assist",
+    "url": "https://www.incaseofcrisis.ai/",
+    "one_line": "Connector that returns your organization's approved emergency protocols, as written, inside AI chats like Claude.",
+    "category": "Planning & Plans",
+    "em_use_cases": [
+      "Give staff approved emergency procedures instead of AI paraphrases",
+      "Keep site-specific protocols in one reviewed library",
+      "Cite the protocol and its approval date with each answer"
+    ],
+    "pricing": "Paid ($3,500 a year for organizations up to 500 employees, early-adopter price through Dec 31, 2026)",
+    "data_caution": "Built for organizations; review the vendor's security posture page before connecting internal protocols.",
+    "em_specific": true,
+    "source_url": "https://www.incaseofcrisis.ai/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "AlertMedia AI Plan Builder",
+    "slug": "alertmedia-ai-plan-builder",
+    "url": "https://www.alertmedia.com/blog/introducing-ai-plan-builder/",
+    "one_line": "Generative AI inside AlertMedia Incident Response that builds and refines incident response plans in minutes.",
+    "category": "Planning & Plans",
+    "em_use_cases": [
+      "Start a response plan from sample plans for hurricanes, floods, wildfires, or evacuations",
+      "Adapt an existing plan to your organization",
+      "Keep response plans current over the planning lifecycle"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "No data-training statement found on this page; confirm terms before uploading internal plans.",
+    "em_specific": false,
+    "source_url": "https://www.alertmedia.com/blog/introducing-ai-plan-builder/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Preppr",
+    "slug": "preppr",
+    "url": "https://preppr.ai/",
+    "one_line": "AI preparedness platform that checks your plans, designs and runs HSEEP exercises, and tracks corrective actions.",
+    "category": "Exercises & Training",
+    "em_use_cases": [
+      "Design tabletops, drills, and assessments from your own plans",
+      "Run live exercises and simulations",
+      "Track findings and corrective actions across exercise cycles"
+    ],
+    "pricing": "Paid (Basic $3,000/yr for one user; Professional $10,000/yr; Enterprise from $20,000/yr; 14-day trial)",
+    "data_caution": "Preppr says customer data never trains models and lists SOC 2 Type II and a passed State of California AI Security Review.",
+    "em_specific": true,
+    "source_url": "https://preppr.ai/pricing",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "CrisisForge",
+    "slug": "crisisforge",
+    "url": "https://www.crisisforge.com/",
+    "one_line": "AI tabletop exercise simulator and plan builder for emergency managers and continuity teams.",
+    "category": "Exercises & Training",
+    "em_use_cases": [
+      "Upload a plan and have AI build exercises that test its procedures",
+      "Generate new injects in real time based on team responses",
+      "Draft BC/DR plans and run gap analysis"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "No public data-training statement found; the app lets organizations configure their own OpenAI or Azure OpenAI connection.",
+    "em_specific": true,
+    "source_url": "https://www.crisisforge.com/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "ATSsim",
+    "slug": "atssim",
+    "url": "https://atssim.com/",
+    "one_line": "Cloud exercise platform with AI-aided inject planning and simulated media and misinformation for EM training.",
+    "category": "Exercises & Training",
+    "em_use_cases": [
+      "Build tabletop, functional, and full-scale exercises from HSEEP-aligned templates",
+      "Train PIO and communications teams against simulated misinformation",
+      "Capture observations for post-exercise analysis"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "No data-training statement found on the site; ask before loading real incident details.",
+    "em_specific": true,
+    "source_url": "https://atssim.com/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "IncidentStudio",
+    "slug": "incidentstudio",
+    "url": "https://incidentstudio.ai/",
+    "one_line": "AI drill builder that turns an incident idea or location photo into scene visuals and drill packets.",
+    "category": "Exercises & Training",
+    "em_use_cases": [
+      "Build drill packets with objectives, discussion questions, and AAR prompts",
+      "Turn a photo of a local target hazard into a training scene",
+      "Support tabletop discussions and command development"
+    ],
+    "pricing": "Freemium (4 free credits; 50 credits $29, 200 credits $99, 600 credits $249)",
+    "data_caution": "Geared to fire and public safety drills; no data-training statement found, so avoid uploading photos showing people or sensitive sites.",
+    "em_specific": false,
+    "source_url": "https://incidentstudio.ai/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "PRATUS AI",
+    "slug": "pratus-ai",
+    "url": "https://pratus.disastertech.com/pratus_ai",
+    "one_line": "Generative AI decision-support tool for emergency managers, combining live situational awareness with lessons learned.",
+    "category": "Situational Awareness & GIS",
+    "em_use_cases": [
+      "Pull live insights from social media, news, and field reports during an event",
+      "Draft SITREPs and after-action reports",
+      "Load past incident data and AARs to guide future responses"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "PRATUS says it does not use customer data for AI model training; its Microsoft 365 integration keeps data in your organization's tenant.",
+    "em_specific": true,
+    "source_url": "https://pratus.disastertech.com/pratus_ai",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Juvare AI Assistant (JAI)",
+    "slug": "juvare-ai-assistant-jai",
+    "url": "https://www.juvare.com/products/add-ons/intelligence-suite/",
+    "one_line": "AI assistant inside WebEOC and Crisis Track for plain-language queries, automated records, and damage assessments.",
+    "category": "Situational Awareness & GIS",
+    "em_use_cases": [
+      "Ask plain-language questions across WebEOC boards and get summaries",
+      "Turn incoming texts and emails into board records automatically",
+      "Use field photos to populate damage assessment records in Crisis Track"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "Juvare says your data is never used for AI model training and JAI follows existing WebEOC permissions.",
+    "em_specific": true,
+    "source_url": "https://www.juvare.com/products/add-ons/intelligence-suite/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Veoci VIA",
+    "slug": "veoci-via",
+    "url": "https://veoci.com/via-ai",
+    "one_line": "Veoci's integrated AI teammate that finds data and builds forms and views from plain-language prompts.",
+    "category": "Situational Awareness & GIS",
+    "em_use_cases": [
+      "Find key incident data and processes faster inside Veoci",
+      "Build forms, print views, or saved views with natural language",
+      "Create knowledge spaces that focus AI answers on specific data"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "Veoci says VIA builds on its data and security practices; no training statement found on the page.",
+    "em_specific": true,
+    "source_url": "https://veoci.com/via-ai",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "EmergenCITY AI",
+    "slug": "emergencity-ai",
+    "url": "https://emergencity.ai/",
+    "one_line": "Geospatial AI that turns plain-language planning questions into a map, numbers, and sourced memo.",
+    "category": "Situational Awareness & GIS",
+    "em_use_cases": [
+      "Find which areas have the most residents in flood zones",
+      "Count hospitals and nursing homes inside hazard areas",
+      "Export a sourced PDF assessment for briefings"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "Security page describes encryption and access controls; no model-training statement found. Outputs are labeled screening-grade.",
+    "em_specific": true,
+    "source_url": "https://emergencity.ai/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Dataminr",
+    "slug": "dataminr",
+    "url": "https://www.dataminr.com/use-cases/emergency-management/",
+    "one_line": "AI real-time event detection from over 1 million public data sources for emergency management.",
+    "category": "Situational Awareness & GIS",
+    "em_use_cases": [
+      "Get early alerts on emerging incidents and disasters",
+      "Build a common operating picture for stakeholders",
+      "Use Intel Agents to add context to unfolding events"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "Works from public data sources; no data-training statement found on this page.",
+    "em_specific": false,
+    "source_url": "https://www.dataminr.com/use-cases/emergency-management/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Everbridge 360 AI",
+    "slug": "everbridge-360-ai",
+    "url": "https://www.everbridge.com/platform/purpose-built-ai/",
+    "one_line": "Critical event management platform using generative AI to summarize alerts and speed communications.",
+    "category": "Public Alerts & Warnings",
+    "em_use_cases": [
+      "Get AI-generated summaries of alerts with recommended actions",
+      "Speed up mass notifications during critical events",
+      "Track risk intelligence across incidents"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "No data-training statement found on this page; review Everbridge security terms before connecting contact lists.",
+    "em_specific": false,
+    "source_url": "https://www.everbridge.com/platform/purpose-built-ai/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Zencity",
+    "slug": "zencity",
+    "url": "https://zencity.io/workflow/incident-response",
+    "one_line": "AI workspace for local government that tracks community signals from detection through after-action.",
+    "category": "Situational Awareness & GIS",
+    "em_use_cases": [
+      "Spot emerging issues and false narratives on social media and news",
+      "Refresh leadership briefings automatically during an incident",
+      "Document what happened for after-action review"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "Works mainly with public community signals; no data-training statement found on this page.",
+    "em_specific": false,
+    "source_url": "https://zencity.io/workflow/incident-response",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Prepared AI (Axon 911)",
+    "slug": "prepared-ai-axon-911",
+    "url": "https://www.axon.com/products/prepared-ai",
+    "one_line": "Assistive AI for 911 call-takers with real-time transcription, call summaries, and translation in 70+ languages.",
+    "category": "Situational Awareness & GIS",
+    "em_use_cases": [
+      "Get structured call details pushed to CAD and responders",
+      "Translate non-English emergency calls in real time",
+      "Support dispatch supervisors with automated summaries"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "Handles 911 caller information, which is sensitive; ask Axon about data use, retention, and compliance before adoption.",
+    "em_specific": true,
+    "source_url": "https://www.axon.com/products/prepared-ai",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Pano AI",
+    "slug": "pano-ai",
+    "url": "https://www.pano.ai/solution",
+    "one_line": "AI-powered wildfire detection from 360-degree mountaintop cameras, with human review of every detection.",
+    "category": "Hazard & Weather",
+    "em_use_cases": [
+      "Get early, verified smoke and wildfire alerts",
+      "Monitor camera views for situational awareness during response",
+      "Share confirmed incidents with response partners at once"
+    ],
+    "pricing": "Contact sales (free access to Pano 360 for first responders in covered regions)",
+    "data_caution": "Camera and detection data; no data-training statement found on the product page.",
+    "em_specific": true,
+    "source_url": "https://www.pano.ai/solution",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Google Flood Hub",
+    "slug": "google-flood-hub",
+    "url": "https://sites.research.google/floods/",
+    "one_line": "Free map of AI flood forecasts up to 7 days ahead for rivers and 24 hours for urban flash floods.",
+    "category": "Hazard & Weather",
+    "em_use_cases": [
+      "Check river flood forecasts ahead of a storm",
+      "Watch flash flood risk in urban areas",
+      "Share forecast maps with partners and the public"
+    ],
+    "pricing": "Free",
+    "data_caution": "Public forecast data, so no agency data is uploaded; treat forecasts as guidance alongside official NWS products.",
+    "em_specific": true,
+    "source_url": "https://sites.research.google/gr/floodforecasting/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "PublicRisk.ai",
+    "slug": "publicrisk-ai",
+    "url": "https://publicrisk.ai/",
+    "one_line": "AI risk intelligence for public agencies, including wildfire modeling and multi-hazard mapping.",
+    "category": "Hazard & Weather",
+    "em_use_cases": [
+      "Model wildfire spread, evacuation timelines, and loss estimates",
+      "Map wildfire, flood, hurricane, and earthquake risk from federal datasets",
+      "Model chemical facility incidents and cascading failures"
+    ],
+    "pricing": "Freemium (free risk tool offered; platform pricing not listed)",
+    "data_caution": "PublicRisk.ai says agency data is never used to train models and never shared.",
+    "em_specific": true,
+    "source_url": "https://publicrisk.ai/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "CLARKE (CRASAR)",
+    "slug": "clarke-crasar",
+    "url": "https://clarke.crasar.org/",
+    "one_line": "AI that assesses building and road damage from drone imagery, free to responding agencies.",
+    "category": "Recovery & Damage Assessment",
+    "em_use_cases": [
+      "Classify building damage structure by structure after a disaster",
+      "Find road damage and blocked routes for access planning",
+      "Export KML, GeoJSON, CSV, reports, and slides"
+    ],
+    "pricing": "Free (provided free of charge to responding agencies with team oversight)",
+    "data_caution": "Runs in the field with no wireless transmission needed; data is used for model training only with the responding agency's permission.",
+    "em_specific": true,
+    "source_url": "https://clarke.crasar.org/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Avila",
+    "slug": "avila",
+    "url": "https://www.getavila.ai/ai-grant-writing-software",
+    "one_line": "AI grant writing software for local government that reads the NOFO and drafts proposals, budgets, and forms.",
+    "category": "Grants & Funding",
+    "em_use_cases": [
+      "Summarize eligibility, budget rules, and review criteria in a NOFO",
+      "Draft grant narratives tied to scoring criteria",
+      "Build SF-424A-aligned budgets and fill federal forms"
+    ],
+    "pricing": "Contact sales",
+    "data_caution": "Drafts from your uploaded documents and past proposals; no data-training statement found, so check terms first.",
+    "em_specific": false,
+    "source_url": "https://www.getavila.ai/ai-grant-writing-software",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "GrantWell",
+    "slug": "grantwell",
+    "url": "https://www.mass.gov/info-details/grantwell-ai-grant-assistant",
+    "one_line": "Free AI grant assistant from Massachusetts for municipalities and community groups applying for federal funds.",
+    "category": "Grants & Funding",
+    "em_use_cases": [
+      "Help small towns without grant writers prepare federal applications",
+      "Support grant drafting for community groups"
+    ],
+    "pricing": "Free",
+    "data_caution": "Built for Massachusetts communities; no data-training statement on the Mass.gov page.",
+    "em_specific": false,
+    "source_url": "https://www.mass.gov/info-details/grantwell-ai-grant-assistant",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Vellarin Grants Desk",
+    "slug": "vellarin-grants-desk",
+    "url": "https://www.vellarin.ai/safety",
+    "one_line": "Grant workspace for public safety agencies that starts from federal award records and tracks deadlines.",
+    "category": "Grants & Funding",
+    "em_use_cases": [
+      "See your agency's federal grant history and open rounds",
+      "Track grant deadlines, reminders, and reporting dates",
+      "Draft applications last, with staff reviewing and submitting"
+    ],
+    "pricing": "Paid (flat annual price; amount not shown)",
+    "data_caution": "Vellarin says uploaded files are used only for your agency, never used to train AI models, and deleted on request.",
+    "em_specific": false,
+    "source_url": "https://www.vellarin.ai/safety",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "ArcGIS AI assistants",
+    "slug": "arcgis-ai-assistants",
+    "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/geoai/whats-new-in-ai-assistants-june-2026",
+    "one_line": "AI assistants built into ArcGIS Online for surveys, analysis suggestions, translation, and metadata.",
+    "category": "Situational Awareness & GIS",
+    "em_use_cases": [
+      "Draft Survey123 damage assessment or shelter surveys from a description",
+      "Translate surveys and public map apps into other languages",
+      "Get workflow suggestions for spatial analysis"
+    ],
+    "pricing": "Paid (included with ArcGIS user types at no additional cost)",
+    "data_caution": "Requires an ArcGIS Online subscription for most assistants; check Esri's AI data terms for your organization.",
+    "em_specific": false,
+    "source_url": "https://www.esri.com/arcgis-blog/products/arcgis-online/geoai/whats-new-in-ai-assistants-june-2026",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "ChatGPT",
+    "slug": "chatgpt",
+    "url": "https://chatgpt.com/",
+    "one_line": "OpenAI's general AI assistant for drafting, summarizing, analyzing files, and brainstorming.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Draft plan outlines, SOPs, and public messages",
+      "Summarize long guidance documents",
+      "Brainstorm exercise scenarios and injects"
+    ],
+    "pricing": "Freemium (Free $0; Go $8; Plus $20; Pro $100 per month)",
+    "data_caution": "Free, Plus, and Pro use content to train models by default (opt-out available); Business and Enterprise don't train by default, and a FedRAMP Moderate version of Enterprise exists.",
+    "em_specific": false,
+    "source_url": "https://chatgpt.com/pricing",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Claude",
+    "slug": "claude",
+    "url": "https://claude.ai/",
+    "one_line": "Anthropic's AI assistant for writing, document review, analysis, and creating files.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Review long plans and pull out gaps or contradictions",
+      "Draft AARs, briefings, and talking points",
+      "Analyze spreadsheets of resources or damage data"
+    ],
+    "pricing": "Freemium (Free $0; Pro $17/month billed annually or $20 monthly; Max from $100/month)",
+    "data_caution": "Consumer plans may use chats for training if you allow it; commercial plans, including Claude for Government (FedRAMP High environment), don't train by default.",
+    "em_specific": false,
+    "source_url": "https://claude.com/pricing",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Microsoft Copilot",
+    "slug": "microsoft-copilot",
+    "url": "https://copilot.microsoft.com/",
+    "one_line": "Microsoft's AI assistant, free with a Microsoft account and built into Microsoft 365 apps.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Draft and edit documents in Word",
+      "Summarize meetings and email threads",
+      "Analyze spreadsheets of incident data"
+    ],
+    "pricing": "Freemium (free tier with a Microsoft account; more with paid Microsoft 365 plans)",
+    "data_caution": "Consumer Copilot may use conversations for training unless you opt out; Microsoft 365 Copilot conversations are not used for training, and government cloud options exist.",
+    "em_specific": false,
+    "source_url": "https://copilot.microsoft.com/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Google Gemini",
+    "slug": "google-gemini",
+    "url": "https://gemini.google.com/",
+    "one_line": "Google's AI assistant for research, drafting, and working with documents and spreadsheets.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Turn dense PDFs and spreadsheets into clear reports",
+      "Research fast-moving topics across the web",
+      "Draft public information and briefings"
+    ],
+    "pricing": "Freemium (Free $0; Google AI Plus $4.99; Google AI Pro $19.99 per month)",
+    "data_caution": "Google says human reviewers may read some chats; don't enter confidential info, and work accounts follow Workspace data terms.",
+    "em_specific": false,
+    "source_url": "https://gemini.google/subscriptions/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Gemini Notebook (formerly NotebookLM)",
+    "slug": "gemini-notebook",
+    "url": "https://notebook.google/",
+    "one_line": "Google's research tool that answers questions grounded only in the documents you upload.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Ask questions across your EOP, annexes, and SOPs with cited answers",
+      "Summarize after-action reports and lessons learned",
+      "Make audio overviews of plans for staff briefings"
+    ],
+    "pricing": "Freemium (standard plan free; higher limits with Google AI Plus, Pro, and Ultra)",
+    "data_caution": "Google says content isn't used to train its models unless an individual shares feedback, and Workspace users' data isn't used even then.",
+    "em_specific": false,
+    "source_url": "https://notebook.google/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Perplexity",
+    "slug": "perplexity",
+    "url": "https://www.perplexity.ai/",
+    "one_line": "AI answer engine that searches the web and cites its sources.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Research hazards, regulations, and best practices with cited sources",
+      "Quickly compare guidance from FEMA and other agencies",
+      "Gather background for briefings"
+    ],
+    "pricing": "Freemium (free Standard plan; Pro and Max paid; Enterprise Pro from $40/month per seat)",
+    "data_caution": "Individual plans allow opting out of AI training; Enterprise plans say data is never used for training.",
+    "em_specific": false,
+    "source_url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Grok",
+    "slug": "grok",
+    "url": "https://grok.com/",
+    "one_line": "xAI's AI assistant for questions, drafting, and searching the web and X.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Draft messages and documents",
+      "Scan public posts on X for emerging incident chatter",
+      "Brainstorm scenarios and checklists"
+    ],
+    "pricing": "Freemium",
+    "data_caution": "xAI may use your content to train models unless you opt out; Private Chat and business plans are not used for training.",
+    "em_specific": false,
+    "source_url": "https://x.ai/legal/faq",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Otter.ai",
+    "slug": "otter-ai",
+    "url": "https://otter.ai/",
+    "one_line": "AI notetaker that records, transcribes, and summarizes meetings with action items.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Transcribe hot washes and planning meetings",
+      "Capture decisions and action items from EOC briefings",
+      "Search past meeting notes when writing AARs"
+    ],
+    "pricing": "Freemium (free forever plan; paid from $19.99/month per user)",
+    "data_caution": "Otter lets you control whether conversations are shared for training; get consent before recording meetings, and avoid sensitive operational details.",
+    "em_specific": false,
+    "source_url": "https://otter.ai/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Fireflies.ai",
+    "slug": "fireflies-ai",
+    "url": "https://fireflies.ai/",
+    "one_line": "AI notetaker that transcribes meetings and turns voice into text.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Record and transcribe coordination calls",
+      "Dictate notes hands-free",
+      "Pull notes together for situation reports"
+    ],
+    "pricing": "Freemium (free plan available)",
+    "data_caution": "Fireflies says it does not use meetings or transcripts to train AI models and lists SOC 2 Type II.",
+    "em_specific": false,
+    "source_url": "https://fireflies.ai/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "DeepL Translator",
+    "slug": "deepl-translator",
+    "url": "https://www.deepl.com/en/translator",
+    "one_line": "AI translation for text, documents, and files, with a free version and paid Pro plans.",
+    "category": "Public Alerts & Warnings",
+    "em_use_cases": [
+      "Draft translations of public alerts and preparedness materials",
+      "Translate documents from partner agencies",
+      "Keep wording consistent with glossaries"
+    ],
+    "pricing": "Freemium (free translator; Individual Pro from €7.49/month billed annually)",
+    "data_caution": "DeepL says free-service content may be used to train and improve its models, while Pro texts are not used for training; have fluent speakers review alerts.",
+    "em_specific": false,
+    "source_url": "https://www.deepl.com/en/privacy",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Google Translate",
+    "slug": "google-translate",
+    "url": "https://translate.google.com/",
+    "one_line": "Free Google translation for text, speech, documents, websites, and camera images.",
+    "category": "Public Alerts & Warnings",
+    "em_use_cases": [
+      "Quickly translate incoming messages from residents",
+      "Translate preparedness flyers and webpages",
+      "Use conversation mode at shelters or assistance centers"
+    ],
+    "pricing": "Free",
+    "data_caution": "Consumer translation service; don't paste personal or sensitive case details, and have fluent speakers review public safety messages.",
+    "em_specific": false,
+    "source_url": "https://translate.google.com/about/?hl=en-US",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Wordly",
+    "slug": "wordly",
+    "url": "https://www.wordly.ai/",
+    "one_line": "AI live translation, transcription, and captions for meetings, briefings, and events.",
+    "category": "Public Alerts & Warnings",
+    "em_use_cases": [
+      "Provide live translation at public meetings and press briefings",
+      "Offer captions and transcripts for accessibility",
+      "Reach residents who speak other languages during a crisis"
+    ],
+    "pricing": "Paid (from about $1,000 for a 10-hour package)",
+    "data_caution": "Wordly lists SOC 2 Type II and ISO 27001; machine translation should be checked for life-safety messages.",
+    "em_specific": false,
+    "source_url": "https://www.wordly.ai/",
+    "verified_date": "2026-12-18"
+  },
+  {
+    "name": "Grammarly",
+    "slug": "grammarly",
+    "url": "https://www.grammarly.com/",
+    "one_line": "AI writing assistant that checks grammar, clarity, and tone.",
+    "category": "General AI Assistants",
+    "em_use_cases": [
+      "Polish public alerts and press releases for clarity",
+      "Tighten reports and grant narratives",
+      "Keep tone consistent across agency messages"
+    ],
+    "pricing": "Freemium (Free $0; Pro $12/member/month billed annually or $30 monthly)",
+    "data_caution": "Grammarly says it doesn't sell user content and doesn't allow third-party providers to train on it; still avoid pasting sensitive details.",
+    "em_specific": false,
+    "source_url": "https://www.grammarly.com/",
+    "verified_date": "2026-12-18"
+  }
+]

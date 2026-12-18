@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Draft an EOP annex outline",
+    "category": "Planning & Plans",
+    "prompt_text": "You are an experienced emergency management planner. Draft an outline for a [hazard or function] annex to our Emergency Operations Plan, consistent with FEMA CPG 101. Include purpose, scope, situation and assumptions, concept of operations, organization and assignment of responsibilities, direction and control, communications, and plan maintenance. For each section, add 2-3 bracketed placeholders showing what local information belongs there. Do not invent local facts, phone numbers, or agency names.\n\nJurisdiction type: [county/city/tribal/campus]\nPrimary hazards: [list]\n\nDo not paste sensitive information, personal data (PII), or non-public operational details. Use placeholders instead.",
+    "tip": "Paste in your plan's existing table of contents (with sensitive parts removed) so the outline matches your format."
+  },
+  {
+    "title": "Gap-check a plan section against CPG 101",
+    "category": "Planning & Plans",
+    "prompt_text": "Act as a plan reviewer. Review the plan section below against the principles in FEMA CPG 101 (whole community, flexible, clear roles). List: (1) strengths, (2) gaps or missing elements, (3) unclear responsibilities, and (4) suggested fixes. Quote the exact sentence you are commenting on. If something cannot be judged from the text, say so rather than guessing.\n\nPlan section:\n[paste redacted text]\n\nRemove names, contact details, security-sensitive locations, and critical infrastructure details before pasting.",
+    "tip": "Ask for a table with columns: quote, issue, suggested fix."
+  },
+  {
+    "title": "Build a tabletop injects list (MSEL starter)",
+    "category": "Exercises & Training",
+    "prompt_text": "You are an exercise designer following HSEEP. Create a draft Master Scenario Events List for a [duration]-hour tabletop on [scenario] for [participating agencies/roles]. Give me a table with: inject #, time, from, to, inject text, expected player action, and the core capability or objective it tests. Objectives:\n[list 3-5 exercise objectives]\n\nUse fictional names and locations. Do not include real personal data, real facility security details, or sensitive plans.",
+    "tip": "Ask it to add 2-3 'curveball' injects that test information sharing."
+  },
+  {
+    "title": "Write a tabletop scenario narrative",
+    "category": "Exercises & Training",
+    "prompt_text": "Write a realistic but fictional scenario narrative for a [hazard] tabletop exercise in a [urban/suburban/rural/coastal] community. Include a short background, the triggering event, conditions at exercise start (weather, time of day, season), and early impacts. Keep it to about 400 words and end with 3 discussion questions for participants. Do not use real incident names tied to real victims, and do not include any personal or sensitive information.",
+    "tip": "Give it local hazard facts that are already public, like flood zone types, to make it feel familiar."
+  },
+  {
+    "title": "Hot-wash notes to HSEEP-style AAR",
+    "category": "After-Action Reports",
+    "prompt_text": "Turn the hot-wash notes below into a draft After-Action Report / Improvement Plan in HSEEP format. Structure: exercise or incident overview, analysis by objective or core capability, strengths, areas for improvement, and an Improvement Plan table (issue, corrective action, responsible party as a role, target date placeholder). Only use what is in the notes; mark anything missing as [needs input].\n\nNotes:\n[paste redacted notes]\n\nBefore pasting, remove names, phone numbers, addresses, medical details, and any sensitive operational information. Refer to people by role only.",
+    "tip": "Have participants review the draft; AI can misread shorthand or attribute comments to the wrong role."
+  },
+  {
+    "title": "Improvement plan tracker from an AAR",
+    "category": "After-Action Reports",
+    "prompt_text": "From the after-action report text below, extract every recommendation or corrective action into a tracker table with columns: #, finding, corrective action, responsible role, priority (high/medium/low) with a one-line reason, suggested timeframe, and status (set to 'Not started'). Do not add recommendations that are not supported by the text.\n\nAAR text:\n[paste redacted AAR]\n\nDo not paste sensitive or personal information.",
+    "tip": "Ask for CSV output so you can paste it straight into a spreadsheet."
+  },
+  {
+    "title": "Plain-language evacuation alert under 90 characters",
+    "category": "Public Alerts & Warnings",
+    "prompt_text": "Write 5 versions of an evacuation alert for [hazard] affecting [general area, e.g., 'Zone B']. Each must be 90 characters or fewer, in plain language, and include: what is happening, what to do, and where to get more information. Avoid jargon and abbreviations. Show the character count next to each.\n\nKey facts: [e.g., leave now, routes open, shelter location as public info]\n\nDo not include personal information or non-public details.",
+    "tip": "Also ask for a 360-character version for channels that allow longer messages."
+  },
+  {
+    "title": "Check an alert for plain language and completeness",
+    "category": "Public Alerts & Warnings",
+    "prompt_text": "Review this draft public warning. Check whether it clearly says: the source, the hazard, the location, the time, what people should do, and when it expires. Flag jargon, unclear wording, or missing information, and suggest a revised version at the same length or shorter. Do not add facts that are not in the draft.\n\nDraft:\n[paste draft alert]\n\nDo not paste personal data or sensitive details.",
+    "tip": "Use it as a second set of eyes, but keep your agency's approval process."
+  },
+  {
+    "title": "Translate and back-translate a public message",
+    "category": "Public Alerts & Warnings",
+    "prompt_text": "Translate the public safety message below into [language]. Keep it plain, respectful, and at a similar reading level. Then translate your result back into English so a reviewer can compare meaning. List any words or phrases that may not translate well or could be misunderstood.\n\nMessage:\n[paste message]\n\nHave a fluent speaker review before publishing. Do not include personal information.",
+    "tip": "Machine translation can miss local terms; back-translation helps catch meaning changes."
+  },
+  {
+    "title": "Draft a situation report (SITREP)",
+    "category": "Situational Awareness & GIS",
+    "prompt_text": "Draft a situation report for [incident type] using only the information below. Use these sections: summary, current situation, impacts, response actions, resource needs, and next operational period priorities. Keep it concise for leadership. Mark missing items as [unknown].\n\nInputs:\n[paste redacted updates]\n\nRemove names, contact details, addresses of individuals, medical information, and sensitive security details before pasting.",
+    "tip": "Give it your agency's SITREP template headings so the output drops right in."
+  },
+  {
+    "title": "Summarize overnight EOC logs",
+    "category": "Situational Awareness & GIS",
+    "prompt_text": "Summarize the EOC activity log entries below for a shift-change briefing. Group by topic (life safety, infrastructure, shelters, logistics, public information). List open items and pending requests separately. Keep each bullet to one line and note timestamps where available.\n\nLog entries:\n[paste redacted log]\n\nRedact personal information and sensitive operational details first.",
+    "tip": "Ask for 'questions the incoming shift should ask' at the end."
+  },
+  {
+    "title": "Decode a grant NOFO",
+    "category": "Grants & Funding",
+    "prompt_text": "Read the Notice of Funding Opportunity text below and produce: eligibility summary, key deadlines, required documents and forms, cost-share requirements, scoring criteria with point values, and a checklist of what our application must include. Cite the section or page for each item. If something is not stated, write 'not stated'.\n\nNOFO text:\n[paste]\n\nDo not paste personal information or confidential budget details.",
+    "tip": "Works well in tools that answer from uploaded documents, so answers stay tied to the source."
+  },
+  {
+    "title": "Organize damage assessment field notes",
+    "category": "Recovery & Damage Assessment",
+    "prompt_text": "Organize the damage assessment notes below into a summary table by area and damage category (affected, minor, major, destroyed) as described in the notes. Count entries per category, list recurring issues, and flag entries that are incomplete or unclear. Do not estimate dollar values unless they are in the notes.\n\nNotes:\n[paste redacted notes]\n\nRemove homeowner names, addresses, phone numbers, insurance details, and photos of people before pasting.",
+    "tip": "Use area or zone labels instead of street addresses."
+  },
+  {
+    "title": "Turn a forecast into planning triggers",
+    "category": "Hazard & Weather",
+    "prompt_text": "Using the official forecast discussion and watch/warning text below, create a planning timeline for the next [72] hours. For each time window, list the expected conditions as stated, possible EM concerns, and suggested preparedness actions to consider. Clearly separate what the forecast says from your suggestions. Do not invent forecast details.\n\nForecast text:\n[paste public forecast]\n\nDo not paste sensitive or personal information.",
+    "tip": "Always confirm against the latest official NWS or local forecast before acting."
+  },
+  {
+    "title": "Plain-language summary of a long guidance document",
+    "category": "General AI Assistants",
+    "prompt_text": "Summarize the document below for emergency management staff who have not read it. Provide: a 3-sentence overview, the 5 most important points, any deadlines or requirements, and what it means for a [county/city] EM office. Cite page or section numbers. If the document does not address something, say so.\n\nDocument:\n[paste or upload, redacted if needed]\n\nOnly upload documents that are public or approved for use in your AI tool; remove sensitive or personal information.",
+    "tip": "Ask follow-up questions like 'What changed from the previous version?' if you upload both."
+  }
+]
