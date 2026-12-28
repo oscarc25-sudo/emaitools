@@ -1,6 +1,8 @@
+import { JsonLd } from "@/components/JsonLd";
 import { ToolCard } from "@/components/ToolCard";
 import { categoryBySlug } from "@/lib/categories";
 import { listEntriesByCategory, listPromptsByCategory } from "@/lib/queries";
+import { absoluteUrl, categoryDescription, categoryTitle, pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -11,12 +13,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { slug } = await params;
   const category = categoryBySlug(slug);
   if (!category) return { title: "Category" };
-  return {
-    title: category.name,
-    description: category.blurb,
-    alternates: { canonical: `/category/${category.slug}` },
-    openGraph: { url: `/category/${category.slug}` },
-  };
+  return pageMetadata({
+    title: categoryTitle(category.name),
+    description: categoryDescription(category.blurb),
+    path: `/category/${category.slug}`,
+  });
 }
 
 export default async function CategoryPage({ params }: { params: Promise<Params> }) {
@@ -27,8 +28,41 @@ export default async function CategoryPage({ params }: { params: Promise<Params>
     listEntriesByCategory(category.name),
     listPromptsByCategory(category.name),
   ]);
+  const pageUrl = absoluteUrl(`/category/${category.slug}`);
+  const description = categoryDescription(category.blurb);
   return (
     <main id="content" className="wrap">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              name: categoryTitle(category.name),
+              description,
+              url: pageUrl,
+              mainEntity: {
+                "@type": "ItemList",
+                numberOfItems: entries.length,
+                itemListElement: entries.map((entry, index) => ({
+                  "@type": "ListItem",
+                  position: index + 1,
+                  name: entry.name,
+                  url: absoluteUrl(`/tools/${entry.slug}`),
+                  description: entry.one_line,
+                })),
+              },
+            },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "EM AI Tools", item: absoluteUrl("/") },
+                { "@type": "ListItem", position: 2, name: category.name, item: pageUrl },
+              ],
+            },
+          ],
+        }}
+      />
       <p className="kicker">
         <Link href="/">Directory</Link>
       </p>

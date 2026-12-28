@@ -1,13 +1,15 @@
 import { SearchForm } from "@/components/SearchForm";
 import { ToolCard } from "@/components/ToolCard";
 import { recordZeroSearch, searchAll } from "@/lib/queries";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Search",
-  robots: { index: false, follow: true },
-};
+export const metadata = pageMetadata({
+  title: "Search AI tools for emergency managers",
+  description: "Search the EM AI Tools directory of AI tools and prompts for emergency managers.",
+  path: "/search",
+  index: false,
+});
 
 export default async function SearchPage({
   searchParams,

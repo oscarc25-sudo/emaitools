@@ -16,6 +16,8 @@ export function Footer() {
             <Link href="/submit">Submit a tool</Link>
             {" · "}
             <Link href="/sponsor">Sponsor</Link>
+            {" · "}
+            <Link href="/llms.txt">llms.txt</Link>
           </p>
         </div>
         <SignupForm id="footer" />

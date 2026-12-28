@@ -1,15 +1,18 @@
+import { JsonLd } from "@/components/JsonLd";
 import { SearchForm } from "@/components/SearchForm";
 import { ToolGroups } from "@/components/ToolGroups";
 import { CATEGORIES } from "@/lib/categories";
 import { listEntries } from "@/lib/queries";
-import { DISCLAIMER } from "@/lib/site";
-import type { Metadata } from "next";
+import { absoluteUrl, HOME_DESCRIPTION, HOME_TITLE, pageMetadata } from "@/lib/seo";
+import { DISCLAIMER, siteUrl } from "@/lib/site";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  alternates: { canonical: "/" },
-  openGraph: { url: "/" },
-};
+export const metadata = pageMetadata({
+  title: HOME_TITLE,
+  description: HOME_DESCRIPTION,
+  path: "/",
+  absolute: true,
+});
 
 export default async function HomePage({
   searchParams,
@@ -20,12 +23,56 @@ export default async function HomePage({
   const entries = await listEntries();
   const specific = entries.filter((entry) => entry.em_specific);
   const general = entries.filter((entry) => !entry.em_specific);
+  const base = siteUrl();
   return (
     <main id="content" className="wrap">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": `${base}/#website`,
+              name: "EM AI Tools",
+              url: `${base}/`,
+              description: HOME_DESCRIPTION,
+              potentialAction: {
+                "@type": "SearchAction",
+                target: {
+                  "@type": "EntryPoint",
+                  urlTemplate: `${base}/search?q={search_term_string}`,
+                },
+                "query-input": "required name=search_term_string",
+              },
+            },
+            {
+              "@type": "CollectionPage",
+              "@id": `${base}/#directory`,
+              url: `${base}/`,
+              name: HOME_TITLE,
+              description: HOME_DESCRIPTION,
+              isPartOf: { "@id": `${base}/#website` },
+              mainEntity: {
+                "@type": "ItemList",
+                numberOfItems: entries.length,
+                itemListElement: entries.map((entry, index) => ({
+                  "@type": "ListItem",
+                  position: index + 1,
+                  name: entry.name,
+                  url: absoluteUrl(`/tools/${entry.slug}`),
+                  description: entry.one_line,
+                })),
+              },
+            },
+          ],
+        }}
+      />
       <p className="kicker">Directory</p>
       <h1>EM AI Tools</h1>
       <p className="lede">
-        AI tools and ready-to-use prompts for emergency management planners, coordinators, and EOC staff.
+        AI tools and ready-to-use <Link href="/prompts">prompts</Link> for emergency management planners,
+        coordinators, and EOC staff, plus a free{" "}
+        <Link href="/tools/aar-builder">HSEEP after-action report builder</Link>.
       </p>
       <p className="disclaimer-inline">{DISCLAIMER}</p>
       {params.error === "email" ? (

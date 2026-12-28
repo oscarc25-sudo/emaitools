@@ -29,6 +29,7 @@ body {
   font-family: var(--sans);
   font-size: 1.0625rem;
   line-height: 1.5;
+  overflow-x: clip;
 }
 a { color: var(--accent); }
 a:hover { text-decoration-thickness: 2px; }
@@ -257,7 +258,9 @@ main { padding: 0.85rem 0 2.5rem; }
     padding-top: 3.5rem;
   }
 }
-.tool-layout { display: grid; gap: 1rem; }
+.tool-layout { display: grid; gap: 1rem; min-width: 0; }
+.tool-layout > * { min-width: 0; }
+.facts a, .panel a, .related { overflow-wrap: anywhere; }
 @media (min-width: 900px) {
   .tool-layout { grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 0.9fr); align-items: start; }
 }
@@ -356,10 +359,47 @@ button.ghost, .ghost { background: transparent; color: var(--accent); border: 0;
 }
 .footer-grid { display: grid; gap: 1rem; }
 @media (min-width: 800px) { .footer-grid { grid-template-columns: 1.3fr 1fr; } }
-.signup { display: grid; gap: 0.45rem; }
+.signup { display: grid; gap: 0.45rem; min-width: 0; }
+.signup-offer {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 650;
+  line-height: 1.35;
+}
 @media (min-width: 640px) {
-  .signup { grid-template-columns: 1fr auto; align-items: start; }
-  .signup .help, .signup label { grid-column: 1 / -1; }
+  .signup { grid-template-columns: minmax(0, 1fr) auto; align-items: start; }
+  .signup .help, .signup label, .signup-offer { grid-column: 1 / -1; }
+}
+.signup button { max-width: 100%; }
+.faq-list { display: grid; gap: 1.15rem; margin-top: 0.4rem; }
+.faq-list article { padding-top: 0.15rem; }
+.faq-list h3 { margin-bottom: 0.25rem; }
+.faq-list p { margin: 0; max-width: 42rem; }
+.related {
+  margin-top: 1.35rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+.cheat-page .button-row { margin: 0.4rem 0 1.2rem; }
+.cheat-sheet { display: grid; gap: 0.2rem; }
+.cheat-group {
+  border-top: 1px solid var(--line);
+  margin-top: 0.85rem;
+  padding-top: 1rem;
+}
+.cheat-group h2 { font-size: 1.05rem; margin: 0 0 0.55rem; }
+.cheat-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+.cheat-group li { min-width: 0; }
+.cheat-group h3 { font-family: var(--sans); font-size: 0.98rem; letter-spacing: 0; margin: 0 0 0.15rem; }
+.cheat-group p { margin: 0; color: var(--muted); }
+@media print {
+  .cheat-page { padding-top: 0; }
+  .cheat-sheet { display: block; column-count: 2; column-gap: 0.35in; }
+  .cheat-group { break-inside: avoid; margin-top: 0.35rem; padding-top: 0.35rem; }
+  .cheat-group h2 { font-size: 10pt; }
+  .cheat-group h3 { font-size: 9pt; }
+  .cheat-group p, .cheat-page .lede, .cheat-page .fine { font-size: 8.5pt; }
+  .cheat-group ul { gap: 0.35rem; }
 }
 .builder-page .device-note {
   background: var(--ok-bg);

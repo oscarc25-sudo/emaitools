@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "EM AI Tools, a directory for emergency management";
+export const alt = "EM AI Tools, a directory of AI tools for emergency managers with a free HSEEP AAR builder";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
