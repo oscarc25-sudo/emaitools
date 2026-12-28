@@ -1,12 +1,11 @@
 import { publicStats } from "@/lib/queries";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Sponsor the directory",
+export const metadata = pageMetadata({
+  title: "Sponsor the emergency management AI directory",
   description: "Sponsor a week on EM AI Tools. See live subscriber and pageview counts, and send a note.",
-  alternates: { canonical: "/sponsor" },
-  openGraph: { url: "/sponsor" },
-};
+  path: "/sponsor",
+});
 
 export default async function SponsorPage({
   searchParams,

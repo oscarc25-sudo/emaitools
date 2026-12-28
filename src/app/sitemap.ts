@@ -12,6 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     { url: base, lastModified: now, changeFrequency: "weekly", priority: 1 },
     { url: `${base}/prompts`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${base}/prompts/cheat-sheet`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${base}/tools/aar-builder`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/submit`, lastModified: now, changeFrequency: "yearly", priority: 0.4 },
     { url: `${base}/sponsor`, lastModified: now, changeFrequency: "monthly", priority: 0.4 },

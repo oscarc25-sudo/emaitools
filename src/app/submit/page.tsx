@@ -1,12 +1,11 @@
 import { CATEGORIES } from "@/lib/categories";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Submit a tool",
+export const metadata = pageMetadata({
+  title: "Submit an AI tool for emergency managers",
   description: "Suggest an AI tool for the emergency management directory. Submissions are reviewed before they are listed.",
-  alternates: { canonical: "/submit" },
-  openGraph: { url: "/submit" },
-};
+  path: "/submit",
+});
 
 const messages: Record<string, string> = {
   sent: "Received. It will not appear in the directory until it is reviewed.",
